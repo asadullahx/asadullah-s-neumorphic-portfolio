@@ -1,0 +1,6 @@
+{
+  "name": "Asadullah's Neumorphic Portfolio",
+  "description": "A high-performance, modern Neumorphic dark-themed portfolio for Asadullah, featuring skills visualization, real-time GitHub repository updates, interactive dashboard controls, and a neat contact interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
